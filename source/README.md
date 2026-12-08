@@ -1,47 +1,48 @@
 
- Original AI Governance Compliance Dossier
+# Regulatory Compliance Dossier
 
 Author: Bergson C. Laguerre
 
- Source Document
+## Final Portfolio Document
 
-Title: Multi-Tier Regulatory Compliance
-Dossier: Preparing a General-Purpose
-Conversational AI (GPAI) for the EU Market
+[Read the complete regulatory compliance dossier](eu-ai-act-compliance-dossier.pdf)
 
- Overview
+### Original Title
 
-This directory contains the original
-regulatory compliance dossier serving as
-the primary source for this GitHub portfolio.
+Multi-Tier Regulatory Compliance Dossier:
+Preparing a General-Purpose Conversational AI (GPAI)
+for the EU Market.
 
- Document Scope
+## Overview
 
-1. Executive Context & System Architecture
+My 11-page dossier examines the regulatory, technical,
+and operational requirements associated with integrating
+general-purpose AI capabilities into an enterprise SaaS
+platform serving the European Union market.
+
+The assessment focuses on AI-assisted recruitment,
+candidate screening, customer sentiment evaluation,
+and conversational AI.
+
+## Document Structure
+
+1. Executive Context and System Architecture
 2. Multi-Tier EU AI Act Classification
-3. Copyright Compliance & Training Data
-   Transparency
-4. Technical Conformity & Lifecycle Governance
-5. Article 50 Transparency UX Specifications
-6. Governance Roadmap & Audit Assurance
-7. Regulatory & Technical References
+3. Copyright Compliance and Training Data Transparency
+4. Technical Conformity and Lifecycle Governance
+5. Article 50 Transparency and UX/UI Specifications
+6. Governance Roadmap and Audit Assurance
+7. Regulatory, Technical and Framework References
 
- Referenced Frameworks
+## Document Status
 
-- EU Artificial Intelligence Act
-- NIST AI Risk Management Framework
-- OECD AI Principles
-- OWASP GenAI Security Project
-- NVIDIA NeMo Guardrails
+Final portfolio edition.
 
- Documentation Integrity
+The dossier presents a regulatory assessment and
+proposed governance architecture. It does not
+constitute a formal legal opinion, conformity
+certification, or independently verified deployment.
 
-Portfolio materials are organized around
-the original dossier's analysis, proposed
-controls, and architectural concepts.
+## Author
 
-Regulatory claims should be verified
-against current official sources before
-being relied upon for compliance decisions.
-
- 
+Bergson C. Laguerre
